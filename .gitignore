@@ -1,0 +1,12 @@
+# build output
+build/
+*.obj
+*.exp
+*.lib
+*.pdb
+*.ilk
+*.asi
+# local test copies and logs
+*.log
+BodyKit/
+*.zip
